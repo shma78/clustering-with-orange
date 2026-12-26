@@ -16,6 +16,4 @@ Install Orange3 and its Geo add-on. Open `kmeans_geographic.ows` and `hierarchic
 
 ## Notes
 
-These are visual Orange workflow files, not Python implementations of clustering algorithms. Dataset availability and add-on versions may affect reproducibility. The original theory report is not redistributed.
-
-This repository documents coursework and hands-on experiments, not a peer-reviewed result or a claim of a novel method.
+These are visual Orange workflow files, not Python implementations of clustering algorithms.
